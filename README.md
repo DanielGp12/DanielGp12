@@ -1,6 +1,6 @@
 ![Banner de DanielGp12](./banner-perfil-b476e23c535d.jpg)
 
-## Hi there 👋
+
 
 <!--
 **DanielGp12/DanielGp12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
