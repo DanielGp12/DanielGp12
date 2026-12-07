@@ -1,4 +1,44 @@
 HOLAAAA!
+<!-- EDJH00 | PROFILE README -->
+
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,ts,python,cpp,php&theme=dark" alt="Java, JavaScript, TypeScript, Python, C++, PHP" />
+</p>
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,angular,nextjs,tailwind&theme=dark" alt="React, Angular, Next.js, Tailwind CSS" />
+</p>
+
+### Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,spring,laravel&theme=dark" alt="Node.js, Spring Boot, Laravel" />
+</p>
+
+### Databases & cloud
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,supabase&theme=dark" alt="MySQL, PostgreSQL, Firebase, Supabase" />
+</p>
+
+### Mobile development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" alt="Android Studio" />
+</p>
+
+### Tools & platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vercel&theme=dark" alt="Git, GitHub, Docker, Postman, Figma, Vercel" />
+</p>
+
+
 
 
 
