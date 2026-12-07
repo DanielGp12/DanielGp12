@@ -1,15 +1,6 @@
 HOLAAAA!
 <!-- EDJH00 | PROFILE README -->
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,spring,laravel&theme=dark" alt="Node.js, Spring Boot, Laravel" />
-</p>
-
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,supabase&theme=dark" alt="MySQL, PostgreSQL, Firebase, Supabase" />
-</p>
-
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vercel&theme=dark" alt=" Docker, Postman, Figma, Vercel" />
