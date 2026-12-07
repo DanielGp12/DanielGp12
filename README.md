@@ -3,7 +3,7 @@ HOLAAAA!
 
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,python,vercel&theme=dark" alt=" Docker, python , Vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,python,c++,mysql,vercel&theme=dark" alt=" Docker, python , c++ , mysql , Vercel" />
 </p>
 
 
