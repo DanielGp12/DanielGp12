@@ -3,7 +3,7 @@ HOLAAAA!
 
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,python,react,spring boot,mysql,vercel&theme=dark" alt=" Docker, python , react , spring boot , mysql , Vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,python,react,springboot,mysql,vercel&theme=dark" alt=" Docker, python , react , springboot , mysql , Vercel" />
 </p>
 
 
